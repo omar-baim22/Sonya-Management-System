@@ -14,11 +14,11 @@ Project Statistics
 
 Metric               | Value
 ---------------------------------------
-Total C++ Files      | 15
-Header Files (.h)    | 7
-Source Files (.cpp)  | 8
-Total Lines          | 2,257
-Main Classes         | 7
+-Total C++ Files      | 15
+-Header Files (.h)    | 7
+-Source Files (.cpp)  | 8
+-Total Lines          | 2,257
+-Main Classes         | 7
 ---------------------------------------
 Line count includes blank lines and comments.
 Key Features
